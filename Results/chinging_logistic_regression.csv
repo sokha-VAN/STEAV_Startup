@@ -1,0 +1,2 @@
+model,best_params,train_score,cv_score,test_score,precision,recall,accuracy,training_time_sec
+LogisticRegression,"{'clf__C': 0.1, 'clf__class_weight': None, 'clf__solver': 'lbfgs'}",0.7644,0.755,0.7661,0.71,0.8318,0.7011,27.18
