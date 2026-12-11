@@ -1,0 +1,2 @@
+model,accuracy,f1_score,precision,recall
+DummyClassifier (most_frequent),0.5883540895321441,0.7408349226531045,0.5883540895321441,1.0
