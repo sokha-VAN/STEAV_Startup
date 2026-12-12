@@ -1,2 +1,0 @@
-model,best_params,train_f1,cv_f1,test_f1,test_accuracy,test_recall,test_precision,test_pr_auc,training_time_sec
-Random Forest,"{'rf__max_depth': 10, 'rf__min_samples_leaf': 1, 'rf__n_estimators': 100}",0.7666788632760093,0.7547626604972694,0.7549019607843137,0.6634129922584988,0.8810068649885584,0.660377358490566,0.7349486992477949,95.1
