@@ -1,0 +1,2 @@
+model,best_params,train_score,cv_score,test_score,f1_score,precision,recall,training_time_sec
+SVC,"{'clf__C': 1.0, 'clf__class_weight': None, 'clf__gamma': 'scale'}",0.7949,0.7536,0.7555,0.7555,0.7393,0.7723,405.66
