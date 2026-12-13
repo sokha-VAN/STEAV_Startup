@@ -1,2 +1,0 @@
-model,best_params,train_score,cv_score,test_score,precision,recall,accuracy,training_time_sec
-DecisionTree,"{'clf__ccp_alpha': 0.0005, 'clf__class_weight': None, 'clf__criterion': 'entropy', 'clf__max_depth': 10, 'clf__min_samples_leaf': 10}",0.7606,0.7458,0.7581,0.7542,0.762,0.7139,137.13
