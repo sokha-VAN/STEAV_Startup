@@ -8,8 +8,9 @@ Early-stage startup investing and accelerator screening carry high failure risk.
 ---
 
 ## 2. Dataset
-- **Source:** `big-startup-secsees-fail-dataset-from-crunchbase`
-- **Link:** `(https://www.kaggle.com/datasets/yanmaksi/big-startup-secsees-fail-dataset-from-crunchbase)`
+- **Dataset Source**: 
+The Dataset used for this project is the [big_startup_secsees_dataset](https://www.kaggle.com/datasets/lolaosama/big-startup-secsees-dataset)
+- **Source**: from [Kaggle](https://www.kaggle.com).
 - **Shared Splits (`Data/processed/`):**
   - Training set: `11,881` startups (`8` raw input features)
   - Test set: `2,971` startups (`8` raw input features)
