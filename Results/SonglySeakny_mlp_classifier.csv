@@ -1,2 +1,0 @@
-model,best_params,train_score,cv_score,test_score,precision,recall,training_time_sec
-MLPClassifier,"{'mlp__alpha': 0.0001, 'mlp__hidden_layer_sizes': (64,)}",0.7618,0.7509,0.7562,0.7419,0.7712,34.77
