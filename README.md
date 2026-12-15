@@ -45,11 +45,11 @@ The Dataset used for this project is the [big_startup_secsees_dataset](https://w
 ## 5. Team Members
 | Name | GitHub Username | Algorithm | Notebook | Shared Tasks |
 | :--- | :--- | :--- | :--- | :--- |
-| SENG Chinging | `@[your-github-username]` | Logistic Regression | `Notebooks/Logistic_Regression_SENG_Chinging.ipynb` | `[Fill in shared tasks, e.g., EDA, presentation slides, evaluation]` |
-| `[Van Sokha]` | `@sokha-VAN` | `[Support Vector Classifier]` | `[Notebooks/Support_Vector_Classifier_VAN_Sokha.ipynb]` | `[Model train (SVC), Conclusion, Live Demo, Table breakdown]` |
-| `[Songly Seakny]` | `@[@seakny12]` | `[Multi-layer Perceptron]` | `[Notebooks/MLP_NeuralNetwork_SONGLY_seakny.ipynb]` | `Splitting Data into Train & Test set, Comparison (Test F1-Score Comparison)]` |
-| `[Lim Sopha]` | `[@limsopha94-bot]` | `[Random Forest]` | `[Notebooks/Random_Forest_LIM_Sopha.ipynb]` | `[Data Collection, Comparison (Overfitting & Generalization Analysis)]` |
-| `[Veiy Soklinna]` | `@[@Beanbean06]` | `[Decision Tree]` | `[Notebooks/decison_tree_Veiy_Soklinna.ipynb]` | `[Fill in shared tasks]` |
+| SENG Chinging | `@chingingseng8-png` | Logistic Regression | `Notebooks/Logistic_Regression_SENG_Chinging.ipynb` | `Fill in shared tasks, e.g., EDA, presentation slides, evaluation` |
+| `Van Sokha` | `@sokha-VAN` | `Support Vector Classifier` | `Notebooks/Support_Vector_Classifier_VAN_Sokha.ipynb` | `Model train (SVC), Conclusion, Live Demo, Table breakdown` |
+| `Songly Seakny` | `@seakny12` | `Multi-layer Perceptron` | `Notebooks/MLP_NeuralNetwork_SONGLY_seakny.ipynb` | `Splitting Data into Train & Test set, Comparison (Test F1-Score Comparison)` |
+| `Lim Sopha` | `@limsopha94-bot` | `Random Forest` | `Notebooks/Random_Forest_LIM_Sopha.ipynb` | `Data Collection, Comparison (Overfitting & Generalization Analysis)` |
+| `Veiy Soklinna` | `@Beanbean06` | `Decision Tree` | `Notebooks/decison_tree_Veiy_Soklinna.ipynb` | `Fill in shared tasks` |
 ## 6. Results Summary & Recommended Model
 Models were evaluated on the shared test set (`2,971` rows) using **F1-Score** as the main metric alongside **Precision** and **Recall**, benchmarked against the `DummyClassifier` (`most_frequent`) baseline (`Test F1: 0.7408`, `Precision: 0.5884`, `Recall: 1.0000`).
 
