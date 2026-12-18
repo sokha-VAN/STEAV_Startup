@@ -1,5 +1,11 @@
 # Startup Survival Prediction (STEAV_Startup)
+**Fundamentals of Machine learning Course - Digital Business - Cambodia Academy of Digital Technology**
 
+
+___
+## Content
+- [1. Business Problem](#1-business-problem)
+___
 ## 1. Business Question
 **Can we predict whether an early-stage startup will survive (`1`: operating, acquired, or IPO) or close (`0`) based on its funding history, industry category, and location?**
 
