@@ -5,12 +5,12 @@
 ___
 ## Content
 - [1. Business Problem](#1-business-problem)
-- [2. Dataset](#2-Dataset)
+- [2. Dataset](#2-dataset)
 - [3. How to Run the Notebooks](#3-how-to-run-the-notebooks)
 - [4. How to Run the Demo App](#4-how-to-run-the-demo-app)
 - [5. Team Members](#5-team-members)
-- [6. Results Summary & Recommended Model](#6-results-summary-&-recommended-model)
-- [7. AI Tools Used](7-ai-tools-used)
+- [6. Results Summary & Recommended Model](#6-results-summary--recommended-model)
+- [7. AI Tools Used](#7-ai-tools-used)
 ___
 ## 1. Business Question
 **Can we predict whether an early-stage startup will survive (`1`: operating, acquired, or IPO) or close (`0`) based on its funding history, industry category, and location?**
