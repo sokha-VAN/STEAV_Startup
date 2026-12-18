@@ -1,7 +1,7 @@
 # Startup Survival Prediction (STEAV_Startup)
 **Fundamentals of Machine learning Course - Digital Business - Cambodia Academy of Digital Technology**
 
-
+We tested five different classification models for Startup Success prediction, this project is very useful for invester who want to invest. it will help them prevent risky of fail startups .Logistic Regression as our final model because it provided the best overall performance based on our evaluation metrics.
 ___
 ## Content
 - [1. Business Problem](#1-business-problem)
@@ -10,7 +10,10 @@ ___
 - [4. How to Run the Demo App](#4-how-to-run-the-demo-app)
 - [5. Team Members](#5-team-members)
 - [6. Results Summary & Recommended Model](#6-results-summary--recommended-model)
-- [7. AI Tools Used](#7-ai-tools-used)
+- [7. Repo Structure](#7-repo-structure)
+- [8. Limitations & Future Improvements](#8-limitations-&-future-improvements)
+- [9. AI Tools Used](#9-ai-tools-used)
+- [10. Team](#10-team)
 ___
 ## 1. Business Question
 **Can we predict whether an early-stage startup will survive (`1`: operating, acquired, or IPO) or close (`0`) based on its funding history, industry category, and location?**
@@ -77,11 +80,37 @@ Models were evaluated on the shared test set (`2,971` rows) using **F1-Score** a
 ### Recommended Model
 **Logistic Regression** is recommended as the primary model because it achieves the highest test F1-score (`0.7661`), beats the baseline with no overfitting gap, trains rapidly, and is easy to explain to stakeholders. *(If missing surviving startups is far costlier than false positives, `RandomForest` can be considered as a high-recall alternative after weighing its slower training time.)*
 
-### Limitations & Next Steps
-* **Limitations:** Simple date/category feature engineering with rare categories (`< 10` occurrences) grouped/ignored, and default classification thresholds with `class_weight=None`.
-* **Next Steps:** Engineer richer funding features (such as time between rounds or funding per round), test probability threshold tuning for specific precision/recall targets, and validate top feature weights with domain experts.
+### 8. Limitations & Future Improvements
+### Limitations
+ 
+- **Static snapshot bias:** A single Kaggle export captures past conditions at one point in time and may not reflect current market shifts or newer trends.
+- **Potential data leakage or prep caveats:** Some cleaning steps in Part A (such as median imputation of `funding_total_usd`) were applied before the train/test split, which can slightly overstate generalization performance. The model notebooks themselves keep scaling and encoding inside a `Pipeline`.
+- **Class imbalance or uneven coverage:** Underrepresented categories or sparse segments can make overall accuracy look stronger than minority-class or subgroup performance. Rare categories (fewer than 10 occurrences) are grouped or ignored.
+- **Risk of overfitting to sample quirks:** Even after comparing models and picking the top performer, results remain tied to the specific train/test split and dataset structure.
+- **Batch/offline workflow constraint:** Built for static dataset analysis rather than real-time streaming or live production pipelines.
+- **Limited feature scope and default threshold:** Only funding, category, and location are used, and all models use the default 0.5 classification threshold.
+ 
+### Future Improvements
+ 
+- **Build leak-free validation pipelines:** Move scaling, imputation, and encoding strictly inside cross-validation folds or `Pipeline` objects (including the Part A cleaning steps) so evaluation metrics reflect unseen data more reliably.
+- **Engineer domain-specific features:** Create interaction terms, ratios, or aggregated features (such as funding velocity, time between rounds, or funding per round) that capture real-world patterns better than raw columns alone.
+- **Tune hyperparameters and decision thresholds:** Run systematic search (such as grid, random, or Bayesian tuning) and adjust classification thresholds to match business costs rather than relying on defaults.
+- **Add automated retraining and drift checks:** Set up periodic re-evaluation with fresh data and monitor input feature shifts so performance does not quietly decay over time.
+- **Package into a lightweight app or API:** Move the Gradio demo beyond Colab into a hosted web interface or prediction endpoint so non-technical users can test scenarios easily.
 
 ---
 
-## 7. AI Tools Used
+## 9. AI Tools Used
 * **Gemini:** Used to write and debug `scikit-learn` pipeline, hyperparameter tuning, evaluation, and visualization code; explain model concepts and feature coefficients; draft presentation slide content; and structure this `README.md`.
+___
+## 10. Team
+ 
+| Member | Contribution |
+|---|---|
+| **Veiy Soklinna** | Problem framing (A1), data cleaning (A3), Decision Tree |
+| **Van Sokha** | Exploratory data analysis (A2), Support Vector Classifier |
+| **Songly Seakny** | Train/test split (A4), MLP Neural Network |
+| **Seng Chinging** | Baseline (A5), Logistic Regression |
+| **Lim Sopha** | Random Forest |
+ 
+**Course:** Fundamentals of Machine Learning (Digital Business), CADT
